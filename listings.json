@@ -1,0 +1,41 @@
+[
+  {
+    "id": "olive-house",
+    "title": "The Olive House",
+    "location": "Mill Valley, CA",
+    "type": "House",
+    "status": "For sale",
+    "price": 2450000,
+    "beds": 4,
+    "baths": 3,
+    "area": 2850,
+    "image": "/assets/olive-house.jpg",
+    "description": "A warm, contemporary retreat tucked into a grove of olive trees. An open living and dining room looks onto a sheltered terrace, with generous space for gathering and a quiet primary suite upstairs."
+  },
+  {
+    "id": "laurel-residence",
+    "title": "Laurel Residence",
+    "location": "Berkeley, CA",
+    "type": "House",
+    "status": "For sale",
+    "price": 1875000,
+    "beds": 3,
+    "baths": 2,
+    "area": 2160,
+    "image": "/assets/laurel-residence.jpg",
+    "description": "An airy mid-century home framed by mature trees. Original wood paneling meets expansive glazing, and the living spaces open into the garden for an easy indoor-outdoor rhythm."
+  },
+  {
+    "id": "coast-house",
+    "title": "The Coast House",
+    "location": "Half Moon Bay, CA",
+    "type": "House",
+    "status": "For sale",
+    "price": 3290000,
+    "beds": 5,
+    "baths": 4,
+    "area": 3420,
+    "image": "/assets/coast-house.jpg",
+    "description": "A modern coastal home with clean lines, spacious terraces, and rooms filled with natural light. A flexible floor plan offers room to work, host friends, and unwind."
+  }
+]
